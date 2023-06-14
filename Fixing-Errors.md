@@ -1,6 +1,7 @@
 This project has multiple failsafes to stop errors but some may still pop up. There is proper error handling and this page will be updated with more information soon. 
-#Examples
-Error 500
+# Examples
+
+**Error 500**
 ```
 Error 500 occurred for input chunk: Then read the comments. Then just leave me alone. Thank you all for your comments. I'm going to show my therapist the post when I see her and talk it through, but honestly it has helped alot. Even if I did cry quite a bit. I'm going to sleep now and won't be back on this post. But thank you all ♥️
 Unicode (9829), ♥, shown (1) times
