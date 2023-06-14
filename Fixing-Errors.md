@@ -10,7 +10,7 @@ Unicode (65039), ️, shown (1) times
 If you see Error 500, this is an issue with the API endpoint that handles the TTS creation. The API endpoint does not have any pre processing, therefore my project needs to handle it on its own. If the error is shown then a Unicode function will be called to try and identify the issue. 
 Theres definitely a more efficient way but I'm lazy and this works a majority of the time.
 
-moov atom not found
+**moov atom not found**
 ```
 [mov,mp4,m4a,3gp,3g2,mj2 @ 0x123e34840] moov atom not found
 /Users/davidliao/Documents/AutoRedditStories-main/mp4/11374y5.mp4: Invalid data found when processing input
